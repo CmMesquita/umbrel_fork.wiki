@@ -1,3 +1,5 @@
+# Issue [#2005](https://github.com/getumbrel/umbrel/issues/2005)
+
 ## Issue Description & Requirements
 
 As Umbrel continues to improve its usability for non-technical users, common administrative tasks should be manageable directly from the dashboard without requiring terminal access.
