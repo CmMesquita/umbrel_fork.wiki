@@ -4,8 +4,7 @@
 
 Currently, to shut down or restart an Umbrel node, users must fully log into the dashboard, navigate to the "Settings" section, and select the "Shutdown" or "Restart" option. This process requires waiting for the system to load and authenticate, which can be highly inconvenient during urgent, time-sensitive situations or when quick access is needed. The request is to add a feature where a shutdown/restart button is accessible directly from the login screen, prompting for a password to ensure authorized access.
 
-![alt](url)
-(colocar uma imagem da login screen do umbrel)
+![alt](https://i.imgur.com/03nW4er.png)
 
 The issue can be found [here](https://github.com/getumbrel/umbrel/issues/2041).
 
