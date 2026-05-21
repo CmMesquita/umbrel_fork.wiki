@@ -29,4 +29,6 @@ Yes, the main repository currently has over 400 open issues. These range from si
 
 - [Issue #2041](https://github.com/CmMesquita/umbrel_fork/wiki/Add-Accessible-Shutdown-Restart-Button-Without-Requiring-Login-(%232041))
 - [Issue #2005](https://github.com/CmMesquita/umbrel_fork/wiki/Ability-to-Add-a-Server-Shutdown-and-Restart-Schedule-to-the-Dashboard-(%232005))
-- [Issue #1990]()
+- [Issue #1990](https://github.com/CmMesquita/umbrel_fork/wiki/Remove-Three-Widgets-Limit-(%231990))
+
+### [Project Maintainability Status](https://github.com/CmMesquita/umbrel_fork/wiki/Project-Maintainability-Status)
